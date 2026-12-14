@@ -7,7 +7,7 @@ The primary data source is the MeltpoolNet dataset, which compiles melt pool dat
 
 The raw data from the MeltpoolNet dataset underwent extensive cleaning and preprocessing to ensure consistency and suitability for the regression and classification tasks. The detailed data-cleaning procedure applied to the MeltpoolNet data is documented in Appendix A of the manuscript. This appendix will be made publicly available upon publication.
 
-References
+## References
 
 Akbari P, Ogoke F, Kao NY, et al (2022) MeltpoolNet: Melt pool characteristic prediction in Metal Additive Manufacturing using machine learning. Addit Manuf 55:. https://doi.org/10.1016/j.addma.2022.102817
 
